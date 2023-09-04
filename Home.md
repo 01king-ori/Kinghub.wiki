@@ -16,3 +16,6 @@ it is very hard for donors to quite know what a charity organization requires si
 ## RISKS 
 1.There might be misappropriation of donations or funds since its hard to authenticate whether the non-government organisations are real or a hoax
 2.The locations for the pickups might be too far away from the non-government organisations
+##Challenges 
+1. I was unable to pull changes from development branch  to main branch
+ 
