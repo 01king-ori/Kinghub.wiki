@@ -2,7 +2,8 @@
 ## Description
 
 
-The kings hub is an online platform which connects donors and non-government organisations where donors can views the non-government organisations that are in need of donations. Hence linking the donor and non-government organisation and making it easy for people to donate easily.When the donor chooses to donate material stuff the non-government organisation is notified of the donation and they are notified of where to pick up the donation.
+The kings hub is an online platform which connects donors and non-government organizations where donors can views the non-government organizations that are in need of donations. Hence linking the donor and non-government organization and making it easy for people to donate easily. When the donor chooses to donate material stuff the non-government organization is notified of the donation and they are notified of where to pick up the donation.
+
 ##Description of the problem
 it is very hard for donors to quite know what a charity organization requires since most organizations do not have a proper channel to air out their needs. Hence they may be given things that they have in plenty and lack some things. There is also no platform where a donor can see a list of organizations at once since most of the times a person may only know of one or none organization hence they may unable to donate items even though they wanted to donate. This platform aims to addressing these problems
 ## Features(SCOPE)
